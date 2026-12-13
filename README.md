@@ -1,5 +1,13 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Project Documentation
+
+Detailed documentation for the project can be found in the `docs` folder:
+
+- [Backend Documentation](docs/backend.md)
+- [Frontend Documentation](docs/frontend.md)
+- [Chat Implementation Plan](docs/chat_implementation.md)
+
 ## Getting Started
 
 First, run the development server:
